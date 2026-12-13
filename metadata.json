@@ -1,0 +1,6 @@
+{
+  "name": "LIFE DROP – Community Blood Donor Registry",
+  "description": "Community blood donor registry, smart blood compatibility matcher, and emergency blood request coordination system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
